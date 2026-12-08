@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Dental Clinic</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f2f8fa;
+      padding: 70px 20px;
+      color: #234;
+    }
+    h1 { color: #167c80; }
+    p { font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Bright Dental Clinic</h1>
+  <p>Welcome! Speak with our AI receptionist to book an appointment.</p>
+  <p>Click the call button at the bottom of the screen.</p>
+
+  <script>
+    (function (d, t) {
+      var g = d.createElement(t);
+      var s = d.getElementsByTagName(t)[0];
+      g.src = "https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js";
+      g.defer = true;
+      g.async = true;
+      s.parentNode.insertBefore(g, s);
+      g.onload = function () {
+        window.vapiSDK.run({
+          apiKey: "636682c0-4896-40c0-a4aa-743270f4e9e3",
+          assistant: "57d23bb2-80b6-430e-9142-2dfa995a3008",
+          config: {}
+        });
+      };
+    })(document, "script");
+  </script>
+</body>
+</html>
