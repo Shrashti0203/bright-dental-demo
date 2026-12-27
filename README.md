@@ -30,9 +30,9 @@ Bright Dental is a conversational AI prototype built to demonstrate how an AI re
 4. The assistant checks appointment availability.
 5. After confirmation, it books the appointment and adds it to Google Calendar.
 
-## Try the Demo
+## [Try the Demo](https://shrashti0203.github.io/bright-dental-demo/)
 
-Bright Dental – Live Demo
+Bright Dental- Live Demo
 
 The webpage is available for viewing. Live voice interactions are not intended for unrestricted public testing.
 
